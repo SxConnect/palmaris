@@ -1,4 +1,4 @@
-const CACHE_NAME = 'palmaris-v2';
+const CACHE_NAME = 'palmaris-v3';
 const APP_SHELL = [
   '/icon-192.png',
   '/icon-512.png',
