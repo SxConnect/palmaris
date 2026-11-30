@@ -19,11 +19,13 @@ RUN npm ci
 
 # ---------- 2. Build ----------
 FROM node:20-alpine AS builder
+ARG CACHEBUST=1
 RUN apk add --no-cache libc6-compat openssl
 WORKDIR /app
 ENV NEXT_TELEMETRY_DISABLED=1
 COPY --from=deps /app/node_modules ./node_modules
 COPY . .
+RUN echo $CACHEBUST
 RUN npx prisma generate && npm run build
 
 # ---------- 3. Execução (site + painel + migrações) ----------
