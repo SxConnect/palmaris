@@ -4,9 +4,9 @@ import { notFound } from "next/navigation";
 const PARCEIROS: Record<string, { title: string; category: string; description: string; products: string[]; catalogs: { name: string; url: string }[] }> = {
   sultools: {
     title: "Sultools",
-    category: "Ferramentas de Usinagem",
+    category: "Ferramentas e tecnologia para usinagem",
     description:
-      "Soluções para operações de usinagem e manufatura, com um portfólio especializado em ferramentas rotativas de metal duro, fresamento, furação, rosqueamento, sistemas de fixação e acessórios de alta precisão. Complementando a linha de ferramentas, oferece soluções para gerenciamento automatizado de estoques e controle de ferramentas, contribuindo para a eficiência operacional, padronização de processos e produtividade industrial.",
+      "A precisão de cada operação começa pela escolha da ferramenta adequada. Com mais de 20 anos de experiência no mercado, a SULTOOLS é especializada na importação, distribuição e assessoria técnica em ferramentas rotativas de metal duro, oferecendo soluções para diferentes processos e níveis de complexidade na usinagem industrial. Seu portfólio contempla sistemas de fixação, fresamento, furação, rosqueamento, matéria-prima em metal duro e soluções automatizadas para gerenciamento de ferramentas e estoques. As soluções atendem aplicações em centros de usinagem CNC, ferramentarias, fabricação de moldes e matrizes, implantes e próteses, produção seriada e indústria de comunicação visual. Além do fornecimento de ferramentas, a SULTOOLS trabalha com orientação técnica voltada à otimização dos processos de usinagem, buscando maior precisão dimensional, qualidade de acabamento, durabilidade do ferramental e eficiência produtiva. É também distribuidora exclusiva da JJ Tools no Brasil, ampliando o acesso da indústria nacional a tecnologias internacionais de usinagem. SULTOOLS. Precisão em cada detalhe. Tecnologia aplicada à produtividade industrial.",
     products: [
       "Fresas de topo (metal duro)",
       "Brocas e alargadores",
@@ -22,17 +22,17 @@ const PARCEIROS: Record<string, { title: string; category: string; description: 
   },
   pesco: {
     title: "Pesco",
-    category: "Automação & Controle",
+    category: "Engenharia elétrica, automação e controle industrial",
     description:
-      "Soluções completas em automação e infraestrutura elétrica industrial, incluindo projetos, fabricação e montagem de painéis elétricos, centros de controle de motores, sistemas de supervisão, redes industriais, instalações e modernização de máquinas e equipamentos.",
+      "Automação inteligente, integração de sistemas e confiabilidade para a indústria. A PESCO Automação & Controle atua no desenvolvimento e na execução de soluções de engenharia elétrica e automação industrial, combinando conhecimento técnico e tecnologia para atender às necessidades específicas de cada operação. Seu portfólio de serviços contempla projetos elétricos, fabricação e montagem de painéis de automação e controle, quadros de distribuição e proteção, centros de controle de motores (CCM), automação de máquinas, instalações elétricas e redes industriais. A empresa também desenvolve soluções com sistemas supervisórios (SCADA), controladores, acionamentos, servomotores e protocolos de comunicação industrial, possibilitando a integração de equipamentos, sistemas e processos produtivos. Sua atuação envolve todas as etapas do projeto: levantamento das necessidades, análise técnica, desenvolvimento da solução, especificação de componentes, execução, instalação, parametrização, comissionamento e partida dos sistemas. Com uma abordagem personalizada, a PESCO busca entregar soluções que contribuam para a eficiência operacional, confiabilidade dos equipamentos, integração dos processos e modernização da infraestrutura industrial. PESCO. Engenharia e tecnologia conectando processos, máquinas e resultados.",
     products: ["Painéis elétricos (QGBT, CCM, PAC)", "Programação de CLP", "Sistemas supervisórios", "Retrofitting de máquinas", "Redes industriais"],
     catalogs: [{ name: "Catálogo Pesco (PDF)", url: "/catalogos/pesco.pdf" }],
   },
   engezer: {
     title: "Engezer",
-    category: "Engenharia e Equipamentos",
+    category: "Instrumentação, análise e monitoramento de processos industriais",
     description:
-      "Soluções para análise, medição e detecção de gases e líquidos, monitoramento ambiental, controle de emissões, eficiência em combustão e segurança de processos industriais. Além do fornecimento de equipamentos, contempla serviços de engenharia, calibração, manutenção, instalação, comissionamento e suporte técnico especializado.",
+      "Confiabilidade operacional começa com informação precisa. Com aproximadamente 30 anos de experiência, a ENGEZER desenvolve sua atuação no fornecimento de soluções para análise, detecção e medição de gases industriais, petroquímicos e líquidos, atendendo às necessidades de monitoramento, controle e segurança de processos. Seu portfólio reúne equipamentos e tecnologias de fabricantes especializados para aplicações em análise de gases, detecção de gases, monitoramento de emissões, medição de líquidos e acompanhamento de variáveis de processo. Além do fornecimento de equipamentos, oferece suporte técnico especializado, serviços de calibração, engenharia e aplicações, fornecimento de peças de reposição, treinamentos e projetos personalizados. Essas soluções contribuem para o monitoramento de processos industriais, o atendimento às exigências operacionais e ambientais e a melhoria da confiabilidade dos sistemas de produção. Com conhecimento técnico, estrutura especializada e parcerias com fabricantes internacionais, a ENGEZER conecta tecnologia e engenharia às necessidades reais da indústria. ENGEZER. Tecnologia em análise e medição para processos industriais mais seguros e confiáveis.",
     products: ["Analisadores de gases", "Detectores de gases e chama", "Ar-condicionado à prova de explosão", "Monitoramento de emissões (CEMS)", "Análise de líquidos"],
     catalogs: [{ name: "Catálogo Engezer (PDF)", url: "/catalogos/engezer.pdf" }],
   },
