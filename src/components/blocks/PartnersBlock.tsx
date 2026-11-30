@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 import type { PartnersData } from "@/lib/blocks";
 
 /**
@@ -42,35 +44,37 @@ export default function PartnersBlock({ data }: { data: PartnersData }) {
           ) : null}
         </div>
 
-        {/* Vitrine de parceiros com divisória e logotipos oficiais */}
-        <div className="mt-12 flex flex-col items-center justify-center gap-8 sm:flex-row sm:gap-14 lg:gap-20">
+        {/* Vitrine de parceiros com cards, descrição e link Leia mais */}
+        <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {data.items.map((partner, index) => (
-            <div key={index} className="flex items-center">
-              <div className="group flex h-28 w-64 sm:h-32 sm:w-72 items-center justify-center rounded-2xl border border-slate-200/90 bg-white p-6 shadow-xs transition duration-300 hover:border-brand-300 hover:shadow-md">
+            <div
+              key={index}
+              className="group flex flex-col rounded-2xl border border-slate-200/90 bg-white p-6 shadow-xs transition duration-300 hover:border-brand-300 hover:shadow-md"
+            >
+              <div className="flex h-24 items-center justify-center">
                 {partner.logoUrl ? (
                   // eslint-disable-next-line @next/next/no-img-element
                   <img
                     src={partner.logoUrl}
                     alt={partner.name}
-                    className="max-h-16 max-w-[210px] w-auto object-contain transition duration-300 group-hover:scale-105"
+                    className="max-h-16 max-w-[200px] w-auto object-contain transition duration-300 group-hover:scale-105"
                   />
                 ) : (
-                  <div className="text-center">
-                    <span className="block text-2xl font-black tracking-wider text-slate-900 sm:text-3xl">
-                      {partner.name}
-                    </span>
-                    {partner.category ? (
-                      <span className="block text-xs font-semibold tracking-wider text-brand-600 uppercase">
-                        {partner.category}
-                      </span>
-                    ) : null}
-                  </div>
+                  <span className="text-2xl font-black tracking-wider text-slate-900">{partner.name}</span>
                 )}
               </div>
-
-              {/* Divisória vertical no desktop entre os parceiros */}
-              {index < data.items.length - 1 ? (
-                <div className="hidden h-16 w-px bg-slate-300/80 sm:ml-14 sm:block lg:ml-20" aria-hidden="true" />
+              {partner.category ? (
+                <span className="mt-3 block text-xs font-semibold tracking-wider text-brand-600 uppercase text-center">
+                  {partner.category}
+                </span>
+              ) : null}
+              {partner.description ? (
+                <p className="mt-3 text-sm text-slate-600 text-center">{partner.description}</p>
+              ) : null}
+              {partner.linkUrl ? (
+                <Link href={partner.linkUrl} className="mt-4 text-center text-sm font-semibold text-brand-600 hover:text-brand-700 hover:underline">
+                  Leia mais →
+                </Link>
               ) : null}
             </div>
           ))}

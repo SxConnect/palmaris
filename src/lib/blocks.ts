@@ -99,6 +99,8 @@ export type PartnerItem = {
   name: string;
   category: string;
   logoUrl?: string;
+  description?: string;
+  linkUrl?: string;
 };
 
 export type PartnersData = {
@@ -268,8 +270,9 @@ export const DEFAULT_PARTNERS: PartnersData = {
   title: "Parceiros que ampliam possibilidades",
   subtitle: "Trabalhamos com as melhores marcas do mercado para entregar soluções completas e confiáveis.",
   items: [
-    { name: "PESCO", category: "Automação & Controle", logoUrl: "/img/logo-pesco.png" },
-    { name: "ENGEZER", category: "Engenharia e Equipamentos", logoUrl: "/img/logo-engezer.png" },
+    { name: "PESCO", category: "Automação & Controle", logoUrl: "/img/logo-pesco.png", description: "Soluções em automação industrial, painéis elétricos e controle de processos.", linkUrl: "/parceiros/pesco" },
+    { name: "ENGEZER", category: "Engenharia e Equipamentos", logoUrl: "/img/logo-engezer.png", description: "Analisadores e detectores de gases industriais para petroquímica e saneamento.", linkUrl: "/parceiros/engezer" },
+    { name: "SULTOOLS", category: "Ferramentas de Usinagem", logoUrl: "/img/logo-sultools.png", description: "Ferramentas rotativas de metal duro para usinagem, distribuidor exclusivo da JJ Tools no Brasil.", linkUrl: "/parceiros/sultools" },
   ],
 };
 
