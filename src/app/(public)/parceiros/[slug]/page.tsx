@@ -6,7 +6,7 @@ const PARCEIROS: Record<string, { title: string; category: string; description: 
     title: "Sultools",
     category: "Ferramentas de Usinagem",
     description:
-      "Distribuidor exclusivo da JJ Tools no Brasil. Ferramentas rotativas de metal duro para usinagem: fresas de topo, brocas, alargadores, rosqueamento e gerenciamento de ferramentas. Mais de 20 anos de experiência.",
+      "Soluções para operações de usinagem e manufatura, com um portfólio especializado em ferramentas rotativas de metal duro, fresamento, furação, rosqueamento, sistemas de fixação e acessórios de alta precisão. Complementando a linha de ferramentas, oferece soluções para gerenciamento automatizado de estoques e controle de ferramentas, contribuindo para a eficiência operacional, padronização de processos e produtividade industrial.",
     products: [
       "Fresas de topo (metal duro)",
       "Brocas e alargadores",
@@ -24,7 +24,7 @@ const PARCEIROS: Record<string, { title: string; category: string; description: 
     title: "Pesco",
     category: "Automação & Controle",
     description:
-      "Soluções em automação industrial, painéis elétricos, CLP, SCADA e retrofitting de máquinas. Atuação em saneamento e indústrias de alta performance.",
+      "Soluções completas em automação e infraestrutura elétrica industrial, incluindo projetos, fabricação e montagem de painéis elétricos, centros de controle de motores, sistemas de supervisão, redes industriais, instalações e modernização de máquinas e equipamentos.",
     products: ["Painéis elétricos (QGBT, CCM, PAC)", "Programação de CLP", "Sistemas supervisórios", "Retrofitting de máquinas", "Redes industriais"],
     catalogs: [{ name: "Catálogo Pesco (PDF)", url: "/catalogos/pesco.pdf" }],
   },
@@ -32,7 +32,7 @@ const PARCEIROS: Record<string, { title: string; category: string; description: 
     title: "Engezer",
     category: "Engenharia e Equipamentos",
     description:
-      "Analisadores e detectores de gases industriais para petroquímica, saneamento e monitoramento ambiental. Representante exclusiva da Control Instruments no Brasil.",
+      "Soluções para análise, medição e detecção de gases e líquidos, monitoramento ambiental, controle de emissões, eficiência em combustão e segurança de processos industriais. Além do fornecimento de equipamentos, contempla serviços de engenharia, calibração, manutenção, instalação, comissionamento e suporte técnico especializado.",
     products: ["Analisadores de gases", "Detectores de gases e chama", "Ar-condicionado à prova de explosão", "Monitoramento de emissões (CEMS)", "Análise de líquidos"],
     catalogs: [{ name: "Catálogo Engezer (PDF)", url: "/catalogos/engezer.pdf" }],
   },
