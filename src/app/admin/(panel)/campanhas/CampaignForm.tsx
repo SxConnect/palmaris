@@ -218,7 +218,7 @@ export default function CampaignForm({
       {/* Prévia da Assinatura Palmaris */}
       <div className="rounded-xl border border-slate-200 bg-slate-50 p-3.5 flex items-center gap-3">
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src="/img/logo-palmaris.jpg" alt="Logo" className="h-10 w-auto object-contain rounded" />
+        <img src="/img/logo-palmaris.png" alt="Logo" className="h-10 w-auto object-contain rounded" />
         <div className="text-xs text-slate-600 leading-tight">
           <strong>Assinatura oficial Palmaris:</strong> Logotipo em alta definição, dados de contato e termo de cancelamento de inscrição inclusos em todos os e-mails disparados.
         </div>

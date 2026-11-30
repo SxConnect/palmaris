@@ -44,7 +44,7 @@ export type SiteSettings = {
 export const DEFAULT_SETTINGS: SiteSettings = {
   siteName: "Palmaris Soluções",
   tagline: "Conectamos indústria, tecnologia e soluções.",
-  logoUrl: "/img/logo-palmaris.jpg",
+  logoUrl: "/img/logo-palmaris.png",
   address: "Av. Industrial, 1000 - Rio de Janeiro - RJ, CEP 22775-000",
   cnpj: "",
   email: "contato@palmaris.com.br",

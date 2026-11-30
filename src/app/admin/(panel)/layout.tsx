@@ -41,7 +41,7 @@ export default async function AdminPanelLayout({
           <div className="flex items-center gap-6">
             <Link href={isAdmin ? "/admin" : "/admin/email"} className="flex items-center gap-2 font-black tracking-tight text-brand-600">
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src="/img/logo-palmaris.jpg" alt="Palmaris" className="h-7 w-auto object-contain" />
+              <img src="/img/logo-palmaris.png" alt="Palmaris" className="h-7 w-auto object-contain" />
               <span className="hidden sm:inline text-slate-900 font-extrabold text-sm">PALMARIS</span>
             </Link>
             <nav className="flex flex-wrap items-center gap-1 sm:gap-2 text-sm">

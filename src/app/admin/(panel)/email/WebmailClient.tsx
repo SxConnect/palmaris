@@ -131,7 +131,7 @@ export default function WebmailClient({
       <div className="flex items-center justify-between border-b border-slate-200 px-5 py-3.5 bg-slate-50/70">
         <div className="flex items-center gap-3">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/img/logo-palmaris.jpg" alt="Palmaris" className="h-8 w-auto object-contain rounded" />
+          <img src="/img/logo-palmaris.png" alt="Palmaris" className="h-8 w-auto object-contain rounded" />
           <div>
             <h1 className="text-sm sm:text-base font-bold text-slate-900 leading-tight">Webmail Palmaris</h1>
             <p className="text-xs text-slate-500 font-medium">Conta ativa: <span className="font-semibold text-brand-600">{currentUser.email}</span></p>
@@ -490,7 +490,7 @@ export default function WebmailClient({
               <div className="rounded-xl border border-slate-200/80 bg-slate-50/60 p-3 flex items-center justify-between text-xs">
                 <div className="flex items-center gap-3">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src="/img/logo-palmaris.jpg" alt="Logo" className="h-8 w-auto object-contain rounded" />
+                  <img src="/img/logo-palmaris.png" alt="Logo" className="h-8 w-auto object-contain rounded" />
                   <div className="text-[11px] text-slate-600">
                     <strong>Assinatura oficial Palmaris:</strong> anexada automaticamente no rodapé do e-mail.
                   </div>

@@ -18,7 +18,7 @@ function buildPalmarisSignature(userName: string, userEmail: string): string {
   <table cellpadding="0" cellspacing="0" border="0" style="border-collapse: collapse;">
     <tr>
       <td style="padding-right: 18px; vertical-align: middle;">
-        <img src="https://palmaris.com.br/img/logo-palmaris.jpg" alt="Palmaris Soluções" width="135" style="display: block; border-radius: 4px; max-width: 135px; height: auto;" />
+        <img src="https://palmaris.com.br/img/logo-palmaris.png" alt="Palmaris Soluções" width="135" style="display: block; border-radius: 4px; max-width: 135px; height: auto;" />
       </td>
       <td style="vertical-align: middle; border-left: 2px solid #e2e8f0; padding-left: 18px; line-height: 1.5;">
         <div style="font-size: 14px; font-weight: bold; color: #0f172a;">${userName}</div>

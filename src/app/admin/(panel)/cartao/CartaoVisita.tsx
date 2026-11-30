@@ -125,7 +125,7 @@ export default function CartaoVisita({ settingsInicial }: { settingsInicial?: Se
             <div className="relative z-10 flex flex-col items-center px-6 py-8">
               {/* Logo */}
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src="/img/logo-palmaris.jpg" alt="Palmaris" className="h-20 w-auto rounded-lg bg-white/95 p-1.5 shadow-lg" />
+              <img src="/img/logo-palmaris.png" alt="Palmaris" className="h-20 w-auto rounded-lg bg-white/95 p-1.5 shadow-lg" />
               <h2 className="mt-4 text-xl font-black tracking-tight">PALMARIS</h2>
               <p className="text-center text-sm font-semibold italic text-blue-100">{s.tagline}</p>
               <p className="mt-1 text-center text-[11px] text-blue-200">Soluções</p>

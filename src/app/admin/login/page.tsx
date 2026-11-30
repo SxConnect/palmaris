@@ -19,7 +19,7 @@ export default function LoginPage() {
         <div className="mb-6 flex flex-col items-center justify-center text-center">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src="/img/logo-palmaris.jpg"
+            src="/img/logo-palmaris.png"
             alt="Palmaris Soluções"
             className="h-14 w-auto object-contain mb-2.5"
           />
