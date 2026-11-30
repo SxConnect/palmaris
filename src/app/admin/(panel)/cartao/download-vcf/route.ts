@@ -12,9 +12,9 @@ export async function GET() {
   const vcf = [
     "BEGIN:VCARD",
     "VERSION:3.0",
-    "N:;Palmaris Representações;;;",
-    "FN:Palmaris Representações",
-    "ORG:Palmaris Representações",
+    "N:;Palmaris Soluções;;;",
+    "FN:Palmaris Soluções",
+    "ORG:Palmaris Soluções",
     `TITLE:${s.tagline}`,
     `TEL;TYPE=CELL:+55${telefone}`,
     `EMAIL;TYPE=INTERNET:${s.email}`,

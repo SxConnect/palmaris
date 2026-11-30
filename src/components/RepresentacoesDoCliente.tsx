@@ -33,7 +33,7 @@ export default function RepresentacoesDoCliente({ clienteId }: { clienteId: stri
 
   return (
     <div className="rounded-lg border border-slate-200 bg-white p-3">
-      <p className="text-xs font-bold text-slate-700 mb-2">🏢 Representações deste cliente</p>
+      <p className="text-xs font-bold text-slate-700 mb-2">🏢 Soluções deste cliente</p>
       {erro && <p className="text-[10px] text-red-600 mb-1">{erro}</p>}
       <div className="flex flex-wrap gap-1.5">
         {reps.map((r) => {

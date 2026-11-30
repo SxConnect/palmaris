@@ -2,7 +2,7 @@ import Link from "next/link";
 import type { HeroData } from "@/lib/blocks";
 
 /**
- * Bloco de Capa (Hero) da Palmaris Representações conforme o mockup:
+ * Bloco de Capa (Hero) da Palmaris Soluções conforme o mockup:
  * "Conectamos indústria, tecnologia e soluções."
  * Call to action duplo e destaque visual com operador técnico industrial.
  */
@@ -83,7 +83,7 @@ export default function HeroBlock({ data }: { data: HeroData }) {
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
                   src={imageUrl}
-                  alt={data.imageAlt || "Palmaris Representações"}
+                  alt={data.imageAlt || "Palmaris Soluções"}
                   className="h-full w-full object-cover object-center transition duration-500 hover:scale-102"
                 />
                 <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-slate-950/40 via-transparent to-transparent" />

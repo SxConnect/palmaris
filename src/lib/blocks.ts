@@ -1,5 +1,5 @@
 /**
- * Tipos e utilitários dos blocos de conteúdo do site da Palmaris Representações.
+ * Tipos e utilitários dos blocos de conteúdo do site da Palmaris Soluções.
  *
  * Cada bloco (tabela `sections`) tem um `kind` que define como ele é
  * renderizado e um `data` (JSON) com os campos editáveis pelo painel.
@@ -166,7 +166,7 @@ export type CtaData = {
 };
 
 export const DEFAULT_HERO: HeroData = {
-  eyebrow: "PALMARIS REPRESENTAÇÕES",
+  eyebrow: "PALMARIS SOLUÇÕES",
   title: "Conectamos indústria,",
   highlightText: "tecnologia e soluções.",
   subtitle:
@@ -230,10 +230,10 @@ export const DEFAULT_SOLUTIONS: SolutionsData = {
 
 export const DEFAULT_ABOUT: AboutData = {
   eyebrow: "SOBRE A PALMARIS",
-  title: "Mais que representação,",
+  title: "Mais que solução,",
   highlightText: "somos integração de soluções.",
   subtitle: "",
-  text: "A Palmaris Representações atua conectando empresas a soluções industriais de alta performance, com foco em automação, controle, monitoramento e eficiência operacional.",
+  text: "A Palmaris Soluções atua conectando empresas a soluções industriais de alta performance, com foco em automação, controle, monitoramento e eficiência operacional.",
   imageUrl: "/img/about-refinery.jpg",
   imageAlt: "Refinaria e planta industrial iluminada ao entardecer",
   features: [

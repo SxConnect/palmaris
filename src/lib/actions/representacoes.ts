@@ -152,7 +152,7 @@ export async function updateVinculoAction(id: string, dados: { status?: string; 
   return { success: "Vínculo atualizado." };
 }
 
-/** Importa representações em lote via CSV (evita duplicatas por nome) */
+/** Importa soluções em lote via CSV (evita duplicatas por nome) */
 export async function importRepresentacoesAction(
   linhas: Array<Record<string, string>>,
 ): Promise<{ success?: string; error?: string }> {

@@ -130,13 +130,13 @@ export default function ClientesClient() {
       )}
 
       <div className="flex items-center gap-2 flex-wrap">
-        <span className="text-xs font-semibold text-slate-600">Filtrar por representação:</span>
+        <span className="text-xs font-semibold text-slate-600">Filtrar por solução:</span>
         <select
           value={filtroRep}
           onChange={(e) => trocarFiltro(e.target.value)}
           className="rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-xs"
         >
-          <option value="">Todas as representações</option>
+          <option value="">Todas as soluções</option>
           {reps.map((r) => <option key={r.id} value={r.id}>{r.nome}</option>)}
         </select>
       </div>

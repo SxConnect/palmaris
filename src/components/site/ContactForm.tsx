@@ -12,7 +12,7 @@ const SUBJECTS = [
   "Eficiência em Combustão",
   "Segurança e Detecção de Gases",
   "Manutenção Industrial",
-  "Parcerias e Representações",
+  "Parcerias e Soluções",
   "Outro assunto",
 ];
 

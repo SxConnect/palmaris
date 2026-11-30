@@ -60,7 +60,7 @@ export default function ImportarRepresentacoes({
         <div className="flex items-center justify-between">
           <div>
             <h3 className="font-bold text-slate-900">
-              {tipo === "representacoes" ? "📥 Importar representações" : "📥 Importar produtos/serviços"}
+              {tipo === "representacoes" ? "📥 Importar soluções" : "📥 Importar produtos/serviços"}
             </h3>
             <p className="text-xs text-slate-500 mt-0.5">
               {tipo === "representacoes"

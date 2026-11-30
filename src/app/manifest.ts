@@ -2,9 +2,9 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "Palmaris Representações — Webmail",
+    name: "Palmaris Soluções — Webmail",
     short_name: "Palmaris",
-    description: "Webmail e portal Palmaris Representações",
+    description: "Webmail e portal Palmaris Soluções",
     start_url: "/admin/email",
     display: "standalone",
     background_color: "#ffffff",

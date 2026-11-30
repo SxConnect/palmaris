@@ -24,7 +24,7 @@ export default async function AdminDashboard() {
     <div>
       <h1 className="mb-1 text-2xl font-bold">Painel do site</h1>
       <p className="mb-6 text-sm text-gray-600">
-        Publique conteúdos, gerencie as soluções e mantenha os dados da Palmaris Representações atualizados.
+        Publique conteúdos, gerencie as soluções e mantenha os dados da Palmaris Soluções atualizados.
       </p>
 
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">

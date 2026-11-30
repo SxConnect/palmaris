@@ -13,7 +13,7 @@ import BlockRenderer from "@/components/blocks/BlockRenderer";
 export const dynamic = "force-dynamic";
 
 /**
- * Página inicial da Palmaris Representações:
+ * Página inicial da Palmaris Soluções:
  * Gerenciada pelo CMS. Se o banco ainda não tiver sido populado com o seed,
  * exibe a estrutura completa padrão fiel ao mockup de layout.
  */

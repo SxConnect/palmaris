@@ -20,7 +20,7 @@ export default function LoginPage() {
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src="/img/logo-palmaris.jpg"
-            alt="Palmaris Representações"
+            alt="Palmaris Soluções"
             className="h-14 w-auto object-contain mb-2.5"
           />
           <h1 className="text-xl font-bold text-slate-900">Portal Palmaris</h1>

@@ -352,7 +352,7 @@ export async function importClientesAction(
         criados++;
       }
 
-      // Vínculos com representações (separados por ; ou |)
+      // Vínculos com soluções (separados por ; ou |)
       const repRaw = (linha.representacao || "").trim();
       if (repRaw && cliente) {
         const nomes = repRaw.split(/[;|]/).map((n) => n.trim().toUpperCase()).filter(Boolean);
@@ -373,7 +373,7 @@ export async function importClientesAction(
     }
     revalidatePath("/admin/clientes");
     return {
-      success: `${criados} criado(s), ${atualizados} atualizado(s), ${vinculos} vínculo(s) de representação.`,
+      success: `${criados} criado(s), ${atualizados} atualizado(s), ${vinculos} vínculo(s) de solução.`,
       criados,
     };
   } catch (e: any) {

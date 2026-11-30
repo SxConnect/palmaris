@@ -42,7 +42,7 @@ export type SiteSettings = {
 };
 
 export const DEFAULT_SETTINGS: SiteSettings = {
-  siteName: "Palmaris Representações",
+  siteName: "Palmaris Soluções",
   tagline: "Conectamos indústria, tecnologia e soluções.",
   logoUrl: "/img/logo-palmaris.jpg",
   address: "Av. Industrial, 1000 - Rio de Janeiro - RJ, CEP 22775-000",
@@ -52,7 +52,7 @@ export const DEFAULT_SETTINGS: SiteSettings = {
   facebookUrl: "",
   instagramUrl: "https://instagram.com/",
   linkedinUrl: "https://linkedin.com/",
-  footerNote: "Representação e integração de soluções industriais de alta performance.",
+  footerNote: "Solução e integração de soluções industriais de alta performance.",
   cardOwner: "Silvano Xavier",
   cardSegmentos: "⚙️|Automação Industrial|🔧|Projetos e Instrumentação|🤝|Soluções em Engenharia",
   cardChamada: "Fale conosco pelo WhatsApp",

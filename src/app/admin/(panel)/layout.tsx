@@ -4,9 +4,7 @@ import { requireAuth } from "@/lib/auth/guard";
 import { logoutAction } from "@/lib/auth/actions";
 
 const ADMIN_NAV_ITEMS = [
-  { href: "/admin/representacoes", label: "Representações" },
-  { href: "/admin/clientes", label: "Clientes" },
-  { href: "/admin/whatsapp", label: "WhatsApp" },
+  { href: "/admin/representacoes", label: "Soluções" },
   { href: "/admin/email", label: "Webmail" },
   { href: "/admin/cartao", label: "Cartão de Visita" },
   { href: "/admin/campanhas", label: "Campanhas" },
@@ -21,9 +19,7 @@ const ADMIN_NAV_ITEMS = [
 ];
 
 const USER_NAV_ITEMS = [
-  { href: "/admin/representacoes", label: "Representações" },
-  { href: "/admin/clientes", label: "Clientes" },
-  { href: "/admin/whatsapp", label: "WhatsApp" },
+  { href: "/admin/representacoes", label: "Soluções" },
   { href: "/admin/email", label: "Webmail" },
   { href: "/admin/cartao", label: "Cartão de Visita" },
 ];

@@ -80,7 +80,7 @@ export default function CartaoVisita({ settingsInicial }: { settingsInicial?: Se
 
   const compartilhar = async () => {
     const dados = {
-      title: "Palmaris Representações",
+      title: "Palmaris Soluções",
       text: "Conectando soluções, construindo resultados. Fale com a Palmaris!",
       url: "https://palmaris.com.br/cartao",
     };
@@ -128,7 +128,7 @@ export default function CartaoVisita({ settingsInicial }: { settingsInicial?: Se
               <img src="/img/logo-palmaris.jpg" alt="Palmaris" className="h-20 w-auto rounded-lg bg-white/95 p-1.5 shadow-lg" />
               <h2 className="mt-4 text-xl font-black tracking-tight">PALMARIS</h2>
               <p className="text-center text-sm font-semibold italic text-blue-100">{s.tagline}</p>
-              <p className="mt-1 text-center text-[11px] text-blue-200">Representações</p>
+              <p className="mt-1 text-center text-[11px] text-blue-200">Soluções</p>
               {s.cardOwner && <p className="mt-1 text-center text-xs font-semibold text-white">{s.cardOwner}</p>}
 
               {/* Segmentos */}

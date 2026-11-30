@@ -1,7 +1,7 @@
 import type { PartnersData } from "@/lib/blocks";
 
 /**
- * Seção de Parceiros da Palmaris Representações conforme mockup:
+ * Seção de Parceiros da Palmaris Soluções conforme mockup:
  * "Parceiros que ampliam possibilidades" com destaque para os logos da Pesco e Engezer.
  */
 export default function PartnersBlock({ data }: { data: PartnersData }) {

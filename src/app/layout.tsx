@@ -5,14 +5,14 @@ import PwaRegister from "@/components/PwaRegister";
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.APP_URL ?? "https://palmarisrepresentacoes.com.br"),
   title: {
-    default: "Palmaris Representações — Conectamos Indústria, Tecnologia e Soluções",
-    template: "%s | Palmaris Representações",
+    default: "Palmaris Soluções — Conectamos Indústria, Tecnologia e Soluções",
+    template: "%s | Palmaris Soluções",
   },
   description:
     "Integração de soluções industriais, automação e parceiros especializados para desafios reais de operação. Conectamos empresas a alta performance.",
   keywords: [
     "Palmaris",
-    "Palmaris Representações",
+    "Palmaris Soluções",
     "automação industrial",
     "controle",
     "telemetria",
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     type: "website",
     locale: "pt_BR",
     url: "/",
-    siteName: "Palmaris Representações",
+    siteName: "Palmaris Soluções",
   },
 };
 

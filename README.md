@@ -1,6 +1,6 @@
-# Palmaris Representações — Site Institucional + CMS
+# Palmaris Soluções — Site Institucional + CMS
 
-Site institucional e CMS da **Palmaris Representações** (Conectamos indústria, tecnologia e soluções).
+Site institucional e CMS da **Palmaris Soluções** (Conectamos indústria, tecnologia e soluções).
 
 - **Site público:** Soluções, Mercados, Parceiros, Projetos e Contato conforme layout do mockup.
 - **Painel do CMS:** `/admin` — gerenciamento dinâmico de páginas, blocos modulares, notícias, mídias, menus e mensagens.

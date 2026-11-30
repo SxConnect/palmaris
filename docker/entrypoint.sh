@@ -1,5 +1,5 @@
 #!/bin/sh
-# Entrypoint do container do site Palmaris Representações (imagem auto-migrante).
+# Entrypoint do container do site Palmaris Soluções (imagem auto-migrante).
 #
 # 1. espera o PostgreSQL ficar disponível;
 # 2. aplica as migrações do Prisma;
@@ -23,5 +23,5 @@ node ./node_modules/prisma/build/index.js migrate deploy
 echo "==> Carregando o conteúdo inicial (idempotente)..."
 node --import tsx prisma/seed.ts
 
-echo "==> Palmaris Representações no ar em http://0.0.0.0:${PORT:-3000} (painel em /admin)"
+echo "==> Palmaris Soluções no ar em http://0.0.0.0:${PORT:-3000} (painel em /admin)"
 exec node server.js

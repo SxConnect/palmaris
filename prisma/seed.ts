@@ -1,5 +1,5 @@
 /**
- * Seed da Palmaris Representações — cria o conteúdo inicial do site e CMS.
+ * Seed da Palmaris Soluções — cria o conteúdo inicial do site e CMS.
  *
  * Idempotente e não destrutivo: cria apenas os registros que ainda não existem.
  */
@@ -28,7 +28,7 @@ const prisma = new PrismaClient({ adapter: new PrismaPg({ connectionString }) })
 const TEXTO_SOLUCOES = `
 <h2>Engenharia, Automação e Representação de Alta Tecnologia</h2>
 <p>
-  A <strong>Palmaris Representações</strong> é especializada na integração de tecnologias industriais
+  A <strong>Palmaris Soluções</strong> é especializada na integração de tecnologias industriais
   avançadas, conectando indústrias de processo e manufatura aos principais fabricantes mundiais de
   instrumentação, automação e controle operacional.
 </p>
@@ -78,7 +78,7 @@ const TEXTO_PARCEIROS = `
 const TEXTO_PROJETOS = `
 <h2>Cases e Projetos Industriais</h2>
 <p>
-  Ao longo de anos de atuação no mercado fluminense e nacional, a Palmaris Representações implementou projetos de alta complexidade em clientes de grande porte.
+  Ao longo de anos de atuação no mercado fluminense e nacional, a Palmaris Soluções implementou projetos de alta complexidade em clientes de grande porte.
 </p>
 <h3>Destaques de Aplicação</h3>
 <ul>
@@ -92,7 +92,7 @@ const TEXTO_PROJETOS = `
 const TEXTO_PORTFOLIO = `
 <h2>Portfólio de Soluções Industriais</h2>
 <p>
-  A <strong>Palmaris Representações</strong> conecta empresas a soluções tecnológicas de alta performance
+  A <strong>Palmaris Soluções</strong> conecta empresas a soluções tecnológicas de alta performance
   para a indústria, oferecendo atendimento técnico-comercial e acesso a produtos e serviços especializados.
 </p>
 <h3>ENGEZER — Instrumentação e Análise de Processos</h3>
@@ -177,7 +177,7 @@ async function main() {
 
   /* 2. Configurações gerais da Palmaris ---------------------------- */
   const settings = {
-    siteName: "Palmaris Representações",
+    siteName: "Palmaris Soluções",
     tagline: "Conectamos indústria, tecnologia e soluções.",
     logoUrl: "/img/logo-palmaris.jpg",
     address: "Av. Industrial, 1000 - Rio de Janeiro - RJ, CEP 22775-000",
@@ -286,7 +286,7 @@ async function main() {
         sectionOrder: 0,
         visible: true,
         data: {
-          eyebrow: "PALMARIS REPRESENTAÇÕES",
+          eyebrow: "PALMARIS SOLUÇÕES",
           title: "Conectamos indústria,",
           highlightText: "tecnologia e soluções.",
           subtitle:
@@ -364,7 +364,7 @@ async function main() {
           eyebrow: "SOBRE A PALMARIS",
           title: "Mais que representação,",
           highlightText: "somos integração de soluções.",
-          text: "A Palmaris Representações atua conectando empresas a soluções industriais de alta performance, com foco em automação, controle, monitoramento e eficiência operacional.",
+          text: "A Palmaris Soluções atua conectando empresas a soluções industriais de alta performance, com foco em automação, controle, monitoramento e eficiência operacional.",
           imageUrl: "/img/about-refinery.jpg",
           imageAlt: "Refinaria e planta industrial iluminada",
           features: [
@@ -518,7 +518,7 @@ async function main() {
 
   /* 7. Fotos iniciais cadastradas no banco de mídias ------------- */
   const initialMediaFiles = [
-    { file: "public/img/logo-palmaris.jpg", alt: "Logotipo Palmaris Representações" },
+    { file: "public/img/logo-palmaris.jpg", alt: "Logotipo Palmaris Soluções" },
     { file: "public/img/hero-operator.jpg", alt: "Operador técnico Palmaris" },
     { file: "public/img/about-refinery.jpg", alt: "Refinaria e planta industrial" },
     { file: "public/img/why-us-operator.jpg", alt: "Especialista técnico industrial" },

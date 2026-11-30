@@ -56,7 +56,7 @@ export default async function CmsPage({ params }: Props) {
         title: "Soluções Industriais",
         content: `
           <h2>Engenharia, Automação e Soluções de Alta Tecnologia</h2>
-          <p>A Palmaris Representações atua com soluções completas para indústrias químicas, petroquímicas, alimentícias, de celulose e saneamento.</p>
+          <p>A Palmaris Soluções atua com soluções completas para indústrias químicas, petroquímicas, alimentícias, de celulose e saneamento.</p>
           <ul>
             <li>Automação e controle com CLPs e supervisórios de última geração</li>
             <li>Montagem e comissionamento de painéis elétricos industriais</li>

@@ -2,7 +2,7 @@ import Link from "next/link";
 import type { CtaData } from "@/lib/blocks";
 
 /**
- * Faixa de Chamada para Ação (CTA) da Palmaris Representações conforme o mockup:
+ * Faixa de Chamada para Ação (CTA) da Palmaris Soluções conforme o mockup:
  * "VAMOS CONVERSAR? Sua operação mais eficiente começa com o parceiro certo."
  */
 export default function CtaBlock({ data }: { data: CtaData }) {

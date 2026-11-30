@@ -36,7 +36,7 @@ services:
       - APP_URL=${APP_URL:-http://palmaris.com.br}
       - ADMIN_EMAIL=${ADMIN_EMAIL:-contato@palmaris.com.br}
       - ADMIN_PASSWORD=${ADMIN_PASSWORD:-Palmaris@2026}
-      - ADMIN_NAME=${ADMIN_NAME:-Palmaris Representações}
+      - ADMIN_NAME=${ADMIN_NAME:-Palmaris Soluções}
       - ADMIN_RESET=${ADMIN_RESET:-true}
       - MAIL_DEFAULT_PASSWORD=${MAIL_DEFAULT_PASSWORD:-Palmaris@2026}
       - CRON_SECRET=${CRON_SECRET:-palmaris-cron-secret-2026}

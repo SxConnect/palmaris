@@ -18,11 +18,11 @@ function buildPalmarisSignature(userName: string, userEmail: string): string {
   <table cellpadding="0" cellspacing="0" border="0" style="border-collapse: collapse;">
     <tr>
       <td style="padding-right: 18px; vertical-align: middle;">
-        <img src="https://palmaris.com.br/img/logo-palmaris.jpg" alt="Palmaris Representações" width="135" style="display: block; border-radius: 4px; max-width: 135px; height: auto;" />
+        <img src="https://palmaris.com.br/img/logo-palmaris.jpg" alt="Palmaris Soluções" width="135" style="display: block; border-radius: 4px; max-width: 135px; height: auto;" />
       </td>
       <td style="vertical-align: middle; border-left: 2px solid #e2e8f0; padding-left: 18px; line-height: 1.5;">
         <div style="font-size: 14px; font-weight: bold; color: #0f172a;">${userName}</div>
-        <div style="font-size: 12px; font-weight: bold; color: #0066f5;">Palmaris Representações</div>
+        <div style="font-size: 12px; font-weight: bold; color: #0066f5;">Palmaris Soluções</div>
         <div style="font-size: 11px; color: #64748b;">Conectamos indústria, tecnologia e soluções.</div>
         <div style="font-size: 12px; color: #334155; margin-top: 4px;">
           📞 (21) 98864-4221 &nbsp;|&nbsp; ✉️ <a href="mailto:${userEmail}" style="color: #0066f5; text-decoration: none;">${userEmail}</a>
@@ -158,7 +158,7 @@ export async function sendCampaignAction(
   }
 
   const signatureHtml = buildPalmarisSignature(
-    fromEmail.includes("comercial") ? "Departamento Comercial" : "Palmaris Representações",
+    fromEmail.includes("comercial") ? "Departamento Comercial" : "Palmaris Soluções",
     fromEmail,
   );
 
@@ -201,7 +201,7 @@ export async function sendCampaignAction(
   ${formattedHtml}
   ${signatureHtml}
   <div style="margin-top: 30px; border-top: 1px solid #cbd5e1; padding-top: 10px; font-size: 11px; color: #94a3b8; text-align: center;">
-    Você recebeu esta mensagem porque mantém contato com a Palmaris Representações.<br>
+    Você recebeu esta mensagem porque mantém contato com a Palmaris Soluções.<br>
     Caso não deseje mais receber comunicações, responda este e-mail com o assunto "Descadastrar".
   </div>
   ${trackingPixel}

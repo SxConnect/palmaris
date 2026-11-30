@@ -2,7 +2,7 @@
   "name": "palmaris-site",
   "version": "1.0.0",
   "private": true,
-  "description": "Site institucional e CMS da Palmaris Representações — Automação, Controle e Eficiência Operacional",
+  "description": "Site institucional e CMS da Palmaris Soluções — Automação, Controle e Eficiência Operacional",
   "scripts": {
     "dev": "next dev",
     "build": "prisma generate && next build",

@@ -1,4 +1,4 @@
-# 🚀 Deploy no Portainer — Palmaris Representações
+# 🚀 Deploy no Portainer — Palmaris Soluções
 
 ## 🐳 Imagem Docker (GHCR)
 ```
@@ -51,7 +51,7 @@ services:
       - APP_URL=${APP_URL:-https://palmarisrepresentacoes.com.br}
       - ADMIN_EMAIL=${ADMIN_EMAIL:-contato@palmarisrepresentacoes.com.br}
       - ADMIN_PASSWORD=${ADMIN_PASSWORD:-Palmaris@2026}
-      - ADMIN_NAME=${ADMIN_NAME:-Palmaris Representações}
+      - ADMIN_NAME=${ADMIN_NAME:-Palmaris Soluções}
       - ADMIN_RESET=${ADMIN_RESET:-false}
       - DB_HOST=db
       - DB_PORT=5432
@@ -96,7 +96,7 @@ networks:
 | `APP_URL` | `https://palmarisrepresentacoes.com.br` |
 | `ADMIN_EMAIL` | `contato@palmarisrepresentacoes.com.br` |
 | `ADMIN_PASSWORD` | Senha inicial de acesso ao `/admin` |
-| `ADMIN_NAME` | `Palmaris Representações` |
+| `ADMIN_NAME` | `Palmaris Soluções` |
 | `ADMIN_RESET` | `false` (mude para `true` apenas se precisar redefinir a senha do admin) |
 | `TRAEFIK_NETWORK` | `portainer_default` (rede do Traefik na VPS) |
 | `TRAEFIK_DOMAIN` | `palmarisrepresentacoes.com.br` (domínio apontado para a VPS) |

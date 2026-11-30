@@ -3,7 +3,7 @@ import SocialLinks from "@/components/site/SocialLinks";
 import { getSiteSettings } from "@/lib/site-settings";
 
 /**
- * Rodapé institucional da Palmaris Representações:
+ * Rodapé institucional da Palmaris Soluções:
  * Logo, chamada de apoio, links rápidos, informações de contato e redes sociais.
  */
 export default async function SiteFooter() {
@@ -15,7 +15,7 @@ export default async function SiteFooter() {
         <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-12">
           {/* Coluna 1: Logo e resumo */}
           <div className="space-y-4 lg:col-span-5">
-            <Link href="/" className="inline-block" aria-label="Palmaris Representações">
+            <Link href="/" className="inline-block" aria-label="Palmaris Soluções">
               {settings.logoUrl ? (
                 // eslint-disable-next-line @next/next/no-img-element
                 <img
@@ -112,7 +112,7 @@ export default async function SiteFooter() {
         </div>
 
         <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t border-slate-800/80 pt-8 text-xs text-slate-400 sm:flex-row">
-          <p>© {new Date().getFullYear()} Palmaris Representações. Todos os direitos reservados.</p>
+          <p>© {new Date().getFullYear()} Palmaris Soluções. Todos os direitos reservados.</p>
           <p className="flex items-center gap-1 text-slate-400">
             Conectamos indústria, tecnologia e soluções.
           </p>
