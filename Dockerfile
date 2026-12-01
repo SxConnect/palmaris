@@ -24,6 +24,7 @@ RUN apk add --no-cache libc6-compat openssl
 WORKDIR /app
 ENV NEXT_TELEMETRY_DISABLED=1
 COPY --from=deps /app/node_modules ./node_modules
+RUN echo 'build-cache-bust-2'
 COPY . .
 RUN echo $CACHEBUST
 RUN npx prisma generate && npm run build
