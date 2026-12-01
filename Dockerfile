@@ -42,6 +42,7 @@ ENV HOSTNAME=0.0.0.0
 RUN addgroup -g 1001 -S nodejs && adduser -S nextjs -u 1001
 
 # Standalone do Next.js (server.js + .next + node_modules traçado)
+RUN echo 'runner-cache-bust'
 COPY --from=builder --chown=nextjs:nodejs /app/.next/standalone ./
 # node_modules completo do deps (inclui prisma CLI, tsx e dependências transitivas)
 COPY --from=deps --chown=nextjs:nodejs /app/node_modules ./node_modules
