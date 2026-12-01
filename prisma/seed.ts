@@ -362,9 +362,9 @@ async function main() {
         visible: true,
         data: {
           eyebrow: "SOBRE A PALMARIS",
-          title: "Mais que representação,",
+          title: "Mais que solução,",
           highlightText: "somos integração de soluções.",
-          text: "A Palmaris Soluções atua conectando empresas a soluções industriais de alta performance, com foco em automação, controle, monitoramento e eficiência operacional.",
+          text: "A Palmaris atua na integração comercial de produtos, serviços e soluções industriais, aproximando empresas de tecnologias e especialistas capazes de atender às demandas de diferentes processos produtivos. Por meio de parcerias estratégicas com empresas especializadas, oferecemos acesso a um portfólio diversificado que contempla instrumentação industrial, análise e monitoramento de processos, automação, sistemas elétricos, segurança industrial e tecnologia para usinagem. Nosso trabalho começa pela compreensão da necessidade de cada operação. Identificamos oportunidades, aproximamos fabricantes e clientes e buscamos as soluções mais adequadas para cada aplicação.",
           imageUrl: "/img/about-refinery.jpg",
           imageAlt: "Refinaria e planta industrial iluminada",
           features: [
@@ -405,8 +405,9 @@ async function main() {
           title: "Parceiros que ampliam possibilidades",
           subtitle: "Trabalhamos com as melhores marcas do mercado para entregar soluções completas e confiáveis.",
           items: [
-            { name: "PESCO", category: "Automação & Controle", logoUrl: "/img/logo-pesco.png" },
-            { name: "ENGEZER", category: "Equipamentos Industriais", logoUrl: "/img/logo-engezer.png" },
+            { name: "ENGEZER", category: "Instrumentação, análise e segurança industrial", logoUrl: "/img/logo-engezer.png", description: "Análise e detecção de gases, monitoramento de processos, combustão, emissões, líquidos, instrumentação e serviços técnicos especializados.", linkUrl: "/parceiros/engezer" },
+            { name: "PESCO", category: "Automação, elétrica e controle industrial", logoUrl: "/img/logo-pesco.png", description: "Projetos elétricos, painéis de força e comando, CCMs, automação de máquinas, redes industriais, instalações, programação e sistemas supervisórios.", linkUrl: "/parceiros/pesco" },
+            { name: "SULTOOLS", category: "Ferramentas e tecnologia para usinagem", logoUrl: "/img/logo-sultools.png", description: "Ferramentas rotativas de metal duro, fresamento, furação, rosqueamento, sistemas de fixação e gerenciamento automatizado de ferramentas.", linkUrl: "/parceiros/sultools" },
           ],
         },
       },
