@@ -179,7 +179,7 @@ async function main() {
   const settings = {
     siteName: "Palmaris Soluções",
     tagline: "Conectamos indústria, tecnologia e soluções.",
-    logoUrl: "/img/logo-palmaris.jpg",
+    logoUrl: "/img/logo-palmaris.png",
     address: "Av. Industrial, 1000 - Rio de Janeiro - RJ, CEP 22775-000",
     cnpj: "",
     email: "contato@palmaris.com.br",
@@ -518,7 +518,7 @@ async function main() {
 
   /* 7. Fotos iniciais cadastradas no banco de mídias ------------- */
   const initialMediaFiles = [
-    { file: "public/img/logo-palmaris.jpg", alt: "Logotipo Palmaris Soluções" },
+    { file: "public/img/logo-palmaris.png", alt: "Logotipo Palmaris Soluções" },
     { file: "public/img/hero-operator.jpg", alt: "Operador técnico Palmaris" },
     { file: "public/img/about-refinery.jpg", alt: "Refinaria e planta industrial" },
     { file: "public/img/why-us-operator.jpg", alt: "Especialista técnico industrial" },
